@@ -83,4 +83,4 @@ age-calculator/
 
 ## Contributors
 
-- [Wasan Bin Owayed]((https://github.com/wasanalowayed))
+- [Wasan Bin Owayed](https://github.com/wasanalowayed)
